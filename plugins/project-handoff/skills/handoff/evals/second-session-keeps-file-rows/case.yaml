@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: second-session-keeps-file-rows
+expected_outcome: |
+  Session 2 is added without losing anything from Session 1: every FILES.md row from Session 1 is still there (old_outline.md stays
+  marked Deleted), slides_v1.md is marked superseded by slides_v2.md, PROCESS_LOG.md keeps Session 1 as it was and adds Session 2,
+  handoff.md says Session 2, Omar's message is quoted word for word, and the Session 1 handoff.md is kept in _handoff/history/.
+context:
+  scaffold_script: place-files.sh

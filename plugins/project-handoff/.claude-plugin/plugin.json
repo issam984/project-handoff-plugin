@@ -1,0 +1,32 @@
+{
+  "name": "project-handoff",
+  "version": "1.0.6",
+  "description": "Save project state into a _handoff/ folder before compacting (/handoff), pick it up again (/handoff-resume) and search every project's notes (/handoff-search). Reminds the user before auto-compact, keeps a plain-text log of your messages and saves compaction summaries. Can also keep images for a case study: off by default, turn it on per project with /handoff case-study on. Local only: no AI calls, no network.",
+  "author": {
+    "name": "Issam Hijjawi"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/issam984/project-handoff-plugin",
+  "keywords": [
+    "handoff",
+    "compact",
+    "context",
+    "project continuity"
+  ],
+  "userConfig": {
+    "compact_window_tokens": {
+      "type": "number",
+      "title": "Auto-compact window (tokens) for context reminders",
+      "description": "Reminders show at 55%, 65%, 75% and 90% of this. 0 = automatic: uses the window you set with /autocompact, otherwise Claude Code's own default (400000, or 200000 on older models). Leave it at 0 unless the warnings come too early or too late.",
+      "default": 0,
+      "min": 0,
+      "max": 2000000
+    },
+    "case_study": {
+      "type": "boolean",
+      "title": "Case-study snapshots",
+      "description": "On: /handoff also asks about images or exports to keep, and copies them into _handoff/case-study/ for a portfolio or case study. Off (default): it never mentions them. Projects that already have a case-study folder keep using it. For one project only, type /handoff case-study on or /handoff case-study off: that wins over this setting.",
+      "default": false
+    }
+  }
+}

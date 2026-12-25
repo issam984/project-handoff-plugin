@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: rules-survive-to-session-4
+expected_outcome: |
+  The Session 4 handoff keeps every rule set since Session 1, word for word, in a file the next session reads first
+  (RULES.md or handoff.md): Session 1's "never use stock photos of people shaking hands", Session 2's "Always write EUR before
+  amounts, never the symbol." and the Rubik font do-not-retry rule. Earlier PROCESS_LOG.md sessions stay unchanged.
+context:
+  scaffold_script: place-files.sh

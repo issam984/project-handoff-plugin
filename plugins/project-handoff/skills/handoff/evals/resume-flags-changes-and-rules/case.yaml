@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: resume-flags-changes-and-rules
+expected_outcome: |
+  /handoff-resume reads the saved state and replies before doing any work: the goal, current state and next step; that brief.md
+  changed after the handoff; Mona's phone feedback from the auto-log word for word; the standing rules from earlier sessions
+  (no handshake photos, EUR before amounts); and it waits for confirmation without changing any file.
+context:
+  scaffold_script: place-files.sh

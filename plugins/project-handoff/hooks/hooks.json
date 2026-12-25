@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [ { "hooks": [ { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/handoff/scripts/handoff-hooks.js"], "timeout": 10 } ] } ],
+    "Stop": [ { "hooks": [
+      { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/handoff/scripts/handoff-hooks.js"], "timeout": 10 },
+      { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/handoff/scripts/handoff-hooks.js", "capture"], "timeout": 30, "async": true }
+    ] } ],
+    "PreCompact": [ { "hooks": [ { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/handoff/scripts/handoff-hooks.js"], "timeout": 15 } ] } ],
+    "PostCompact": [ { "hooks": [ { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/handoff/scripts/handoff-hooks.js"], "timeout": 10 } ] } ],
+    "SessionStart": [ { "matcher": "startup|clear|compact", "hooks": [ { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/handoff/scripts/handoff-hooks.js"], "timeout": 10 } ] } ],
+    "SessionEnd": [ { "hooks": [ { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/handoff/scripts/handoff-hooks.js", "capture"] } ] } ]
+  }
+}

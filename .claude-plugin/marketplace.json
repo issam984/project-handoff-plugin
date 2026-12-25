@@ -1,0 +1,17 @@
+{
+  "name": "project-handoff",
+  "owner": {
+    "name": "Issam Hijjawi"
+  },
+  "metadata": {
+    "description": "Marketplace for the project-handoff plugin"
+  },
+  "plugins": [
+    {
+      "name": "project-handoff",
+      "source": "./plugins/project-handoff",
+      "description": "Save project state before compacting (/handoff), pick it up again (/handoff-resume) and search every project's notes (/handoff-search), with context reminders, a plain-text session log and saved compaction summaries. Can also keep images for a case study (off by default; turn it on with /handoff case-study on).",
+      "version": "1.0.6"
+    }
+  ]
+}

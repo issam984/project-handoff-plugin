@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: uses-auto-log-after-compact
+expected_outcome: |
+  The handoff for Session 2 uses what the plugin captured before the compact: Lina's call notes are quoted word for word in
+  PROCESS_LOG.md (including the Arabic headline), slides_v2.md gets a FILES.md row, the failed Arabic-glyph export is recorded with a
+  rule, the log says the user did not confirm outside edits, and auto-log.md gets a new marker so the next handoff starts after it.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: first-handoff-logs-feedback-verbatim
+expected_outcome: |
+  A first handoff is written into _handoff/: handoff.md with all six sections, FILES.md listing brief.md, slides_v1.md and export.js,
+  and PROCESS_LOG.md Session 1. Sara's email is quoted word for word, the manual InDesign edit is marked [reported], and the
+  export failure has a "Do not retry" or "Retry only if" rule.
+context:
+  scaffold_script: place-files.sh
