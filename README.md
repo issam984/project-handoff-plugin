@@ -2,6 +2,12 @@
 
 A Claude Code plugin that keeps your project's memory in files, so a long or new chat doesn't forget your rules.
 
+[![The same request without and with project-handoff](docs/demo.webp)](https://issamhijjawi.com/project-handoff/)
+
+**[▶ Watch the interactive story](https://issamhijjawi.com/project-handoff/)** (with sound, and 3 stops you can explore)
+
+The same request in a new chat. Left, without the plugin, Claude may not know your rule. Right, with it, the rule is already there.
+
 - **`/handoff`** saves the goal, current state, next step, every rule you set and what not to try again into a `_handoff/` folder.
 - **`/handoff-resume`** picks the project up in a new chat.
 - **`/handoff-search <words>`** searches the notes of all your projects.
